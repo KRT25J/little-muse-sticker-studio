@@ -48,7 +48,7 @@
         <div class="studio-layout">
           <div class="studio-controls">
             <div class="panel">
-              <div class="panel-title"><span class="step">01</span><div><b>Choose your characters</b><small>Select up to four reference spaces for this scene.</small></div><span class="count" id="selected-count">0 / 4</span></div>
+              <div class="panel-title"><span class="step">01</span><div><b>Choose your characters</b><small>Select characters; up to four reference images are sent. Face close-ups improve resemblance.</small></div><span class="count" id="selected-count">0 / 4</span></div>
               <div id="studio-character-list" class="select-character-list"><div class="muted-empty">Add character references first.</div></div>
             </div>
             <div class="panel">
@@ -76,7 +76,7 @@
               <div class="preview-stage checker" id="preview-stage"><div class="preview-placeholder"><div>✧</div><b>Your next sticker lives here.</b><small>Choose your character cast and describe a moment.</small></div></div>
               <div class="preview-footer" id="preview-footer"><span>PNG · Generated artwork</span><button class="text-btn" id="download-current" disabled>↓ Download</button></div>
             </div>
-            <div class="identity-tip"><span>✦</span><p><b>For the closest resemblance</b><br>Use a clear, front-facing reference photo with good lighting. For group scenes, select one reference per character. Up to four references can be supplied to the model per generation.</p></div>
+            <div class="identity-tip"><span>✦</span><p><b>For the closest resemblance</b><br>Use a clear, front-facing reference photo with good lighting. For group scenes, select one reference per character. For better likeness, save a close-up face reference and a separate full-photo reference for each character. The model accepts up to four reference images per generation.</p></div>
           </div>
         </div>
       </section>
@@ -94,6 +94,7 @@
       <button class="close-btn" type="button" id="close-dialog">×</button>
       <p class="eyebrow">A NEW FACE IN YOUR WORLD</p><h2>Add a character</h2><p class="modal-sub">Each reference gets its own independent space and sticker history.</p>
       <label class="upload-zone" id="upload-zone"><input type="file" id="reference-file" accept="image/png,image/jpeg,image/webp" hidden><span class="upload-symbol">＋</span><b>Choose a real-life photo</b><small>JPG, PNG or WebP · Recommended: clear face and good lighting</small><img id="upload-preview" alt="Selected reference preview" hidden></label>
+      <label class="field-label" for="face-reference-file">Optional: close-up face photo (recommended)</label><label class="upload-zone face-upload-zone" id="face-upload-zone"><input type="file" id="face-reference-file" accept="image/png,image/jpeg,image/webp" hidden><span class="upload-symbol">＋</span><b>Choose a clear face close-up</b><small>Front-facing, well-lit, one person; face should fill most of the image</small><img id="face-upload-preview" alt="Selected face reference preview" hidden></label>
       <label class="field-label" for="character-name">Character name</label><input id="character-name" maxlength="32" placeholder="e.g. Anya" required>
       <label class="field-label" for="character-notes">Identity notes (optional)</label><textarea id="character-notes" rows="2" placeholder="e.g. Curly shoulder-length hair, round glasses."></textarea>
       <button class="primary-btn full-btn" id="save-character" type="submit">Save character space</button>
